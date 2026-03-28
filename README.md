@@ -12,3 +12,4 @@ A simple project built to explore the Base ecosystem.
 
 ## Purpose
 Learning and building on Base blockchain.# base-activity-tracker
+Built on Base ecosystem 🚀
